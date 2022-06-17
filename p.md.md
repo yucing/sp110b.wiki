@@ -7,6 +7,12 @@
 ## [程式碼來源](https://github.com/pranav93y/Basic-FTP-Client-Server)
 * 程式碼皆為網路上的
 
+## 執行
+### server
+* ./ftpserver <listen-port>
+### client
+* ./ftpclient <server-ip> <server-listen-port>
+
 ### ftpclient.c
 ```c
 #include 	<sys/types.h>
