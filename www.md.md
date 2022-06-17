@@ -2,6 +2,7 @@
 * [什麼是FTP](https://experience.dropbox.com/zh-tw/resources/what-is-ftp)
 * [什麼是SFTP伺服器](https://www.ipswitch.com/tw/resources/best-practices/sftp-server)
 * [什麼是SSH](https://codecharms.me/posts/security-ssh)
+* [維基百科-CA](https://zh.wikipedia.org/zh-tw/%E8%AF%81%E4%B9%A6%E9%A2%81%E5%8F%91%E6%9C%BA%E6%9E%84)
 
 # SFTP SSH File Transfer Protocol
 * 透過安全外殼協定 SSH 資料串流來運作的獨立協定
@@ -51,4 +52,15 @@
 ---- | ---- | ----
 功能 | 執行指令 | 資料傳輸
 CA | 無 | 有
+
+# Certificate Authority / CA
+* 數位憑證認證機構, 也可稱電子商務認證中心
+* 電子商務交易中受信任的第三方
+* 承擔公鑰體系中公鑰的合法性檢驗責任
+## 介紹
+* 為每個使用公開金鑰的使用者發放一個數位憑證
+* 使攻擊者不能偽造和篡改憑證
+* 負責產生、分配並管理所有餐與網上交易的個體所需的數位憑證
+* 安全電子交易的核心環節
+
 
