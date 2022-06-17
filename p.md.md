@@ -8,9 +8,13 @@
 
 ## 執行
 ### server
-* ./ftpserver <listen-port>
+```
+ ./ftpserver <listen-port>
+```
 ### client
+```
 * ./ftpclient <server-ip> <server-listen-port>
+```
 
 ## [執行結果](wp.md)
 
