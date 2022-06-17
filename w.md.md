@@ -1,5 +1,6 @@
 # 參考資料
-* [維基百科](https://zh.wikipedia.org/zh-tw/%E6%96%87%E4%BB%B6%E4%BC%A0%E8%BE%93%E5%8D%8F%E8%AE%AE)
+* [維基百科-FTP](https://zh.wikipedia.org/zh-tw/%E6%96%87%E4%BB%B6%E4%BC%A0%E8%BE%93%E5%8D%8F%E8%AE%AE)
+* [維基百科-Client-server model](https://zh.wikipedia.org/zh-tw/%E4%B8%BB%E5%BE%9E%E5%BC%8F%E6%9E%B6%E6%A7%8B)
 * [甚麼是FTP](http://www.ftpserver.tw/ftp.html)
 
 # FTP (File Transfer Protocol) 檔案傳輸協定
@@ -8,8 +9,6 @@
 * 能操作任何類型的檔案而不需進一步處理
 > * 高延遲
 * 主從式架構 Client-server model
-
-# [What's Client-server model?](ww.md)
 
 # 歷史
 * 由 Abhay Bhushan 編寫, 並於1971年4月16日作為RFC 114發布
@@ -33,3 +32,18 @@
 > > * 創立被動模式
 *  被動模式 : 只要求伺服器端產生一個監聽相應埠的行程
 > * 解決防火牆問題
+
+# 主從式架構 Client-server model
+* 將客戶端與伺服器端區分開
+* 每個客戶端軟體都可向伺服器或應用程式伺服器發出請求
+* 常見例子 : 網際網路上用的網頁
+
+# 主從式特徵
+## 伺服器端
+* 被動角色
+* 等待使用者請求
+* 處理請求並傳回結果
+## 客戶端
+* 主動角色
+* 發送請求
+* 等待直到回應
