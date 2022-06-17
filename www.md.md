@@ -27,3 +27,14 @@
 4. 小美用 私鑰B (只有小美知道), 將檔案解密
 5. 小美用 公鑰A (證明是小明的電子簽名), 將檔案解密
 6. 小美看到訊息
+
+# 加密演算法 RSA v.s DSA
+* 皆為公鑰加密演算法 public-key encryption algorithms
+## RSA Rivest-Shamir-Adleman
+* 最早出現的加密演算法之一
+* 之前受專利保護, 現已沒有
+* 所有 SSH client 都支援 RSA
+* 因為時間有點久, 使用 4096 bits 的鑰匙長度來加密, 較安全
+## DSA Digital Signature Algorithm
+* 鑰匙長度只能為 1024 bits
+* 目前常用的還是 RSA
