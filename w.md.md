@@ -7,7 +7,9 @@
 * 用於「客戶端」和「伺服器」間檔案傳輸的應用層協定
 * 能操作任何類型的檔案而不需進一步處理
 > * 高延遲
-* 主從式架構
+* 主從式架構 Client-server model
+
+# [What's Client-server model?](ww.md)
 
 # 歷史
 * 由 Abhay Bhushan 編寫, 並於1971年4月16日作為RFC 114發布
