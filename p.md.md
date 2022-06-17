@@ -4,7 +4,7 @@
 ## [FTP 運作方式](ww.md)
 
 ## [程式碼來源](https://github.com/pranav93y/Basic-FTP-Client-Server)
-* 程式碼皆為網路上的
+* 程式碼皆來自此
 
 ## 執行
 ### server
