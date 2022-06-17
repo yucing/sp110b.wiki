@@ -13,6 +13,8 @@
 ### client
 * ./ftpclient <server-ip> <server-listen-port>
 
+## [執行結果](wp.md)
+
 ### ftpclient.c
 ```c
 #include 	<sys/types.h>
