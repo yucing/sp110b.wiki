@@ -1,5 +1,6 @@
 # FTP client/server
-## [甚麼是 FTP ?](w.md)
+## [什麼是 FTP ?](w.md)
+## [什麼是 SFTP ?](www.md)
 ## [FTP 運作方式](ww.md)
 
 ## [程式碼來源](https://github.com/pranav93y/Basic-FTP-Client-Server)
