@@ -38,3 +38,17 @@
 ## DSA Digital Signature Algorithm
 * 鑰匙長度只能為 1024 bits
 * 目前常用的還是 RSA
+
+# SSL/TSL
+* SSL 現已變成 TLS
+* 建立網站與訪客之間的安全連線協定 ( Ex: 網站前面的鎖 )
+## 連線
+* 瀏覽器(客戶端)連上網站(伺服器端)時, 進行「握手的儀式」, 並使用 CA (Certificate Authority) 進行身分確認
+
+# SSH v.s SSL/TLS
+ 
+~ | SSH | TLS
+---- | ---- | ----
+功能 | 執行指令 | 資料傳輸
+CA | 無 | 有
+
