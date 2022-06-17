@@ -1,6 +1,7 @@
 # 參考資料
 * [維基百科-FTP](https://zh.wikipedia.org/zh-tw/%E6%96%87%E4%BB%B6%E4%BC%A0%E8%BE%93%E5%8D%8F%E8%AE%AE)
 * [維基百科-Client-server model](https://zh.wikipedia.org/zh-tw/%E4%B8%BB%E5%BE%9E%E5%BC%8F%E6%9E%B6%E6%A7%8B)
+* [維基百科-對等網路](https://zh.wikipedia.org/zh-tw/%E5%B0%8D%E7%AD%89%E7%B6%B2%E8%B7%AF)
 * [甚麼是FTP](http://www.ftpserver.tw/ftp.html)
 
 # FTP (File Transfer Protocol) 檔案傳輸協定
@@ -47,3 +48,14 @@
 * 主動角色
 * 發送請求
 * 等待直到回應
+
+# 對等網路 peer-to-peer (P2P)
+* 去中心化、依靠使用者群交換資訊的網路體制
+* 減低網路傳輸中的節點, 降低資料遺失的風險
+* 常見例子 : 比特幣
+
+# Client-server module v.s P2P
+
+~ | Client-server module | P2P
+---- | ---- | ----
+角色 | 客戶端和伺服器端分開 | 可同時扮演客戶端跟伺服器端
