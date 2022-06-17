@@ -1,5 +1,5 @@
-[exercise1](e1.md)
+[exercise1-compiler](e1.md)
 
-[exercise2](e2.md)
+[exercise2-c6](e2.md)
 
-[exercise3](e3.md)
+[exercise3-jit](e3.md)
