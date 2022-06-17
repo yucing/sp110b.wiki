@@ -2,7 +2,8 @@
 * [維基百科-FTP](https://zh.wikipedia.org/zh-tw/%E6%96%87%E4%BB%B6%E4%BC%A0%E8%BE%93%E5%8D%8F%E8%AE%AE)
 * [維基百科-Client-server model](https://zh.wikipedia.org/zh-tw/%E4%B8%BB%E5%BE%9E%E5%BC%8F%E6%9E%B6%E6%A7%8B)
 * [維基百科-對等網路](https://zh.wikipedia.org/zh-tw/%E5%B0%8D%E7%AD%89%E7%B6%B2%E8%B7%AF)
-* [甚麼是FTP](http://www.ftpserver.tw/ftp.html)
+* [什麼是FTP?](http://www.ftpserver.tw/ftp.html)
+* [什麼是FTP?](https://experience.dropbox.com/zh-tw/resources/what-is-ftp)
 
 # FTP (File Transfer Protocol) 檔案傳輸協定
 * 「8位元」的客戶端-伺服器端協定
