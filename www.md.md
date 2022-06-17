@@ -1,0 +1,29 @@
+# 參考資料
+* [什麼是FTP](https://experience.dropbox.com/zh-tw/resources/what-is-ftp)
+* [什麼是SFTP伺服器](https://www.ipswitch.com/tw/resources/best-practices/sftp-server)
+* [什麼是SSH](https://codecharms.me/posts/security-ssh)
+
+# SFTP SSH File Transfer Protocol
+* 透過安全外殼協定 SSH 資料串流來運作的獨立協定
+* 可提供較高的保護層級
+* port number : 22
+
+# 什麼是 SSH ?
+* 一個連線加密機制
+* 提供防火牆友好和加密的通道檔案運輸使用
+* 先將訊息加密後再傳送
+
+# SSH 加密機制
+* 使用 public-key cryptography 為資料流加密
+## public-key
+* 每一個使用者有2把鑰匙 : 公鑰 public key 和 私鑰 secret key
+* 私鑰 : 電子簽名與解密, 公鑰 : 讓別人確認簽名的正確性與加密成只有自己能解密的檔案
+### 例子 : 小明要傳檔案給小美
+* 小明 : 公鑰 A, 私鑰 A
+* 小美 : 公鑰 B, 私鑰 B
+1. 小明用 私鑰A (小明的電子簽名) , 將檔案加密一次
+2. 小明用 公鑰B (只有小美能看) ,再將檔案加密一次
+3. 小明傳訊息給小美
+4. 小美用 私鑰B (只有小美知道), 將檔案解密
+5. 小美用 公鑰A (證明是小明的電子簽名), 將檔案解密
+6. 小美看到訊息
